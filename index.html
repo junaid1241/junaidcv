@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junaid Ahmed - CV</title>
+    <style>
+        /* CSS Styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.5;
+            margin: 0;
+            padding: 20px;
+        }
+        .resume-container {
+            max-width: 850px;
+            margin: auto;
+            background: #fff;
+            padding: 40px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        
+        /* Header & Profile Picture */
+        .header-section {
+            display: flex;
+            align-items: center;
+            border-bottom: 3px solid #0056b3;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        .profile-pic {
+            width: 120px;
+            height: 140px;
+            background-color: #2bc1e6; /* Matches the blue background of the photo */
+            border: 2px solid #ddd;
+            margin-right: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 12px;
+            text-align: center;
+        }
+        .profile-pic img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .header-info h1 {
+            margin: 0;
+            color: #0056b3;
+            font-size: 2.5em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .header-info p {
+            margin: 8px 0 0;
+            font-size: 0.95em;
+            color: #555;
+        }
+
+        /* Sections */
+        h2 {
+            color: #0056b3;
+            font-size: 1.2em;
+            text-transform: uppercase;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 5px;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+        p {
+            margin-top: 5px;
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+        ul {
+            margin-top: 5px;
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+
+        /* Utility Classes for Layout */
+        .flex-between {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+        .item-title {
+            font-weight: bold;
+            color: #222;
+        }
+        .item-subtitle {
+            font-style: italic;
+            color: #555;
+        }
+        .item-date {
+            font-weight: bold;
+            color: #0056b3;
+            font-size: 0.9em;
+        }
+
+        /* Multi-column lists for skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        .skills-grid ul {
+            margin: 0;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px 12px;
+            text-align: left;
+            font-size: 0.9em;
+        }
+        th {
+            background-color: #f8f9fa;
+            color: #0056b3;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume-container">
+    
+    <div class="header-section">
+        <div class="profile-pic">
+            <img src="junaid.jpg" alt="Profile Picture">
+        </div>
+        <div class="header-info">
+            <h1>JUNAID AHMED</h1>
+            <p><strong>Mobile:</strong> (+92) 3181821050 | <strong>Email:</strong> junaidg666333@gmail.com</p>
+            <p><strong>Address:</strong> Wah Cantt, Pakistan.</p>
+        </div>
+    </div>
+
+    <section>
+        <h2>CAREER OBJECTIVE</h2>
+        <p>"As a Computer Engineer graduate with expertise in software development, artificial intelligence, and database systems, I am passionate about leveraging my technical skills to build scalable, innovative solutions. With hands-on experience in AI-driven chat-bots, web development, and programming, I aim to contribute to impactful projects while continuously learning emerging technologies. My goal is to join a progressive organization where I can apply my knowledge, collaborate with teams, and deliver efficient software solutions aligned with industry best practices."</p>
+    </section>
+
+    <section>
+        <h2>PROFILE SUMMARY</h2>
+        <p>"Motivated and results-driven Computer Science professional with strong skills in Python, Java, C++, SQL, and web development. Experienced in developing AI-powered applications, managing databases, and building full-stack solutions. Skilled in applying machine learning, natural language processing (NLP), and OCR technologies to solve real-world problems. Adept at collaborating with cross-functional teams, implementing efficient coding practices, and ensuring project deliverables meet technical and business goals. Enthusiastic about continuous learning and committed to staying current with emerging IT trends and technologies."</p>
+    </section>
+
+    <section>
+        <h2>EDUCATIONAL BACKGROUND</h2>
+        <div class="flex-between">
+            <span class="item-title">Computer System Engineering | University of Engineering and Technology, Peshawar</span>
+            <span class="item-date">2027</span>
+        </div>
+        <p>CGPA: 2.77</p>
+
+        <div class="flex-between">
+            <span class="item-title">HSSC (Pre-Engineering) | Federal Board of Intermediate & Secondary Education</span>
+            <span class="item-date">2021</span>
+        </div>
+        <p>1st Division</p>
+
+        <div class="flex-between">
+            <span class="item-title">SSC (Science) | Federal Board of Intermediate & Secondary Education</span>
+            <span class="item-date">2019</span>
+        </div>
+        <p>1st Division, Grade - A</p>
+    </section>
+
+    <section>
+        <h2>KEY SKILLS & COMPETENCIES</h2>
+        <div class="skills-grid">
+            <div>
+                <ul>
+                    <li>Programming</li>
+                    <li>Web Development</li>
+                    <li>Database Management</li>
+                    <li>AI & ML Tools</li>
+            
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li>Adaptability & Flexibility</li>
+                    <li>Attention to Detail & Accuracy</li>
+                    <li>Time Management & Prioritization</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>CAREER HIGHLIGHTS</h2>
+        <ul>
+            <li>Developed an AI-driven medical chat-bot using NLP, OCR, and Python, trained on PubMed datasets for reliable healthcare responses.</li>
+            <li>Built a real-time weapon detection system leveraging YOLOv11n and OpenCV for enhanced surveillance accuracy.</li>
+            <li>Designed and implemented Banking and Library Management Systems using Java and SQL to streamline operations and record-keeping.</li>
+            <li>Created multiple academic web applications for data management and automation using HTML, CSS, and Firebase integration.</li>
+            <li>Provided peer mentorship on AI project deployment, improving model performance and integration for student-led initiatives.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>PROFESSIONAL EXPERIENCE</h2>
+        
+      
+
+        <
+    </section>
+
+    <section>
+        <h2>CERTIFICATIONS</h2>
+        <ol>
+            <li>
+                <strong>PYTHON</strong> (August, 2025 - November, 2025)<br>
+                POF WELFARE COMPUTER CENTER, WAH CANTT.
+            </li>
+           
+    
+        </ol>
+    </section>
+
+    <section>
+        <h2>DIGITAL SKILLS</h2>
+        <p>MS Office suite 2003/2007/2010/2013, Python Advanced</p>
+    </section>
+
+    <section>
+        <h2>LANGUAGE SKILLS</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Language</th>
+                    <th>Listening</th>
+                    <th>Reading</th>
+                    <th>Writing</th>
+                    <th>Speaking</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Urdu, Native</strong></td>
+                    <td>Proficient User</td>
+                    <td>Proficient User</td>
+                    <td>Proficient User</td>
+                    <td>Proficient User</td>
+                </tr>
+                <tr>
+                    <td><strong>English</strong></td>
+                    <td>Proficient User</td>
+                    <td>Proficient User</td>
+                    <td>Proficient User</td>
+                    <td>Proficient User</td>
+                </tr>
+                <tr>
+                    <td><strong>Pashto</strong></td>
+                    <td>Basic User</td>
+                    <td>Basic User</td>
+                    <td>Basic User</td>
+                    <td>Basic User</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>ORGANIZATIONAL SKILLS</h2>
+        <div class="skills-grid">
+            <ul>
+                <li>Organizational Agreement Executions</li>
+                <li>Effective Time Management</li>
+                <li>Reports Generation & Review</li>
+            </ul>
+            <ul>
+                <li>Debugging & Optimization Strategies</li>
+                <li>Multitasking & Prioritization</li>
+                <li>Cross-functional Collaboration</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>COMMUNICATION & INTERPERSONAL SKILLS</h2>
+        <div class="skills-grid">
+            <ul>
+                <li>Arrangement & Minutes of the Meetings</li>
+                <li>Presentation Skills</li>
+                <li>Problem-solving under pressure</li>
+                <li>Team Collaboration</li>
+            </ul>
+            <ul>
+                <li>Clear Technical Documentation</li>
+                <li>Cultural Sensitivity</li>
+                <li>Volunteer/Charity Work</li>
+                <li>AI Research & Development Reading</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>HOBBIES</h2>
+        <ul>
+            <li>Strategy Games</li>
+            <li>Travelling</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>PERSONAL INFORMATION</h2>
+        <p><strong>Father's Name:</strong> Shabir Ahmed Malik | <strong>Nationality:</strong> Pakistani | <strong>Gender:</strong> Male | <strong>Date of Birth:</strong> 02/10/2002 | <strong>Marital Status:</strong> Single</p>
+    </section>
+
+    
+
+</div>
+
+</body>
+</html>
